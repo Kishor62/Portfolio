@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 @import "tailwindcss";
 
 @theme {
@@ -15,7 +15,6 @@
   --color-text-secondary: #94a3b8;
   --color-border: rgba(148, 163, 184, 0.1);
 }
-
 * {
   margin: 0;
   padding: 0;
@@ -242,7 +241,7 @@ body {
   margin-left: auto;
   margin-right: auto;
 }
-=======
+
 
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
@@ -288,4 +287,4 @@ body{
     max-width: 1320px;
   }
 }
->>>>>>> 9de6c718db7c0adccf0331c764b0d559988cacab
+

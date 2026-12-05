@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Navbar from "./components/Navbar";
@@ -104,26 +104,7 @@ function App() {
         <Footer />
       </motion.div>
     </AnimatePresence>
-=======
-import React from "react";
-import Nav from "./components/Nav/Nav";
-import Home from "./components/Home/Home";
-import About from "./components/About/About";
-import Project from "./components/Project/Project";
-import Contact from "./components/Contact/Contact";
-import Certifications from "./components/Certification/Certification";
-function App() {
-  return (
-    <div>
-      <Nav/>
-      <Home />
-      <About/>
-      <Project/>
-      <Certifications/>
-      <Contact/>
-    </div>
->>>>>>> 9de6c718db7c0adccf0331c764b0d559988cacab
-  );
+  )
 }
 
 export default App;
