@@ -1,0 +1,164 @@
+/* ========== Navbar Base ========== */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 75px;
+  background: rgba(10, 10, 10, 0.95);
+  backdrop-filter: blur(12px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 50px;
+  z-index: 1000;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+nav h1 {
+  color: #ffffff;
+  font-size: 1.8rem;          /* thoda bada */
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin: 0;
+}
+
+/* ========== Desktop Menu ========== */
+.desktopmenu {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+.desktopmenu li {
+  color: #a3a3a3;
+  font-size: 1.15rem;         /* text size bada kiya */
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  padding: 6px 0;
+}
+
+/* Hover effect */
+.desktopmenu li:hover {
+  color: #22d3ee;
+}
+
+/* ========== Active / Highlight ========== */
+.desktopmenu .active,
+.desktopmenu li.active {
+  color: #22d3ee !important;
+  font-weight: 600;
+}
+
+.desktopmenu li::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2.5px;
+  background: #22d3ee;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.desktopmenu li:hover::after,
+.desktopmenu .active::after,
+.desktopmenu li.active::after {
+  width: 100%;
+}
+
+/* ========== Hamburger ========== */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+.ham {
+  width: 26px;
+  height: 3px;
+  background: #ffffff;
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+.hamburger.open .ham:nth-child(1) {
+  transform: rotate(45deg) translate(6px, 6px);
+}
+
+.hamburger.open .ham:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.open .ham:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* ========== Mobile Menu ========== */
+.mobilemenu {
+  display: none;
+  position: fixed;
+  top: 75px;
+  left: 0;
+  width: 100%;
+  background: #0a0a0a;
+  flex-direction: column;
+  padding: 15px 0;
+  list-style: none;
+  margin: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  transform: translateY(-15px);
+  opacity: 0;
+  transition: all 0.3s ease;
+  z-index: 999;
+}
+
+.mobilemenu.show {
+  display: flex;
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.mobilemenu li {
+  color: #a3a3a3;
+  font-size: 1.2rem;          /* mobile pe bhi thoda bada */
+  padding: 16px 40px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.mobilemenu li:hover,
+.mobilemenu .active {
+  color: #22d3ee;
+  background: rgba(34, 211, 238, 0.1);
+  font-weight: 600;
+}
+
+/* ========== Responsive ========== */
+@media (max-width: 768px) {
+  nav {
+    padding: 0 20px;
+    height: 70px;
+  }
+
+  nav h1 {
+    font-size: 1.5rem;
+  }
+
+  .desktopmenu {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+}
